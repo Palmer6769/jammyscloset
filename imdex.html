@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JammyCloset</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🛍️ JammyCloset</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#cart">Cart</a>
+    </nav>
+  </header>
+
+  <section id="products">
+    <h2>Our Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="images/dress1.jpg" alt="Dress">
+        <h3>Summer Dress</h3>
+        <p>KSh 1500</p>
+        <button onclick="addToCart('Summer Dress',1500)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <img src="images/shoes1.jpg" alt="Shoes">
+        <h3>Stylish Shoes</h3>
+        <p>KSh 2500</p>
+        <button onclick="addToCart('Stylish Shoes',2500)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p id="total">Total: KSh 0</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<style>/css
+
+<!DOCTYPE css>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+}
+header {
+  background: #ff4081;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+.product-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.product {
+  background: white;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  width: 200px;
+  text-align: center;
+}
+.product img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+button {
+  background: #ff4081;
+  color: white;
+  border: none;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button:hover {
+  background: #e91e63;
+}
+#cart {
+  background: white;
+  margin: 20px;
+  padding: 15px;
+  border-radius: 8px;
+}
